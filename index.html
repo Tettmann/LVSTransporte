@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <title>LVS Transportes</title>
+</head>
+
+<body>
+
+  <!-- ======= Cabeçalho ======= -->
+  <header class="cabecario">
+    <div class="interface">
+      <div class="MenuDireita">
+        <a href="index.html">
+          <img src="img/teste1.png" alt="Logo LVS Transportes">
+        </a>
+      </div>
+      <div class="MenuEsquerda" id="menuEsquerda">
+        <nav>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="SobreNos/SobreNos.html">Sobre Nós</a></li>
+            <li><a href="DuvidaFrequente/Duvida.html">Dúvidas Frequentes</a></li>
+            <li><a href="formulario/FORM1.html">Trabalhe Conosco</a></li>
+          </ul>
+        </nav>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <i class="bi bi-list"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ======= Hero ======= -->
+  <section class="Inicio" aria-label="Hero">
+    <div class="TelaNegra" aria-hidden="true"></div>
+    <div class="interface-Inicio">
+      <div class="InicioLeft">
+        <div class="primeiro">
+          <div class="prim">
+            <i class="bi bi-box-seam" aria-hidden="true"></i>
+            Logística Inteligente
+          </div>
+        </div>
+        <div class="segunda">
+          <h1>Conectando Destinos <span>com Eficiência</span></h1>
+          <p>Reduza atrasos, tenha controle total das entregas e conte com uma operação estruturada, com rastreamento em tempo real e equipe dedicada garantindo eficiência e previsibilidade no seu dia a dia</p>
+        </div>
+        <div class="terceira">
+          <div class="terce"><i class="bi bi-clock" aria-hidden="true"></i>Entrega Garantida</div>
+          <div class="terce"><i class="bi bi-shield-check" aria-hidden="true"></i>Equipe Especializada</div>
+          <div class="terce"><i class="bi bi-box-seam" aria-hidden="true"></i>Rastreamento em Tempo Real</div>
+        </div>
+        <div class="quarta">
+          <button onclick="document.getElementById('servicos').scrollIntoView({ behavior: 'smooth' })" aria-label="Rolar para a seção de serviços">
+            Saiba Mais
+          </button>
+        </div>
+      </div>
+      <div class="InicioRight" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- ======= Serviços ======= -->
+  <section class="servicos" id="servicos" aria-label="Nossos Serviços">
+    <div class="interface-servico">
+      <div class="cima">
+        <h2>Conheça nossos serviços</h2>
+        <p>Soluções logísticas que unem agilidade, segurança e compromisso.</p>
+      </div>
+      <div class="baixo">
+        <div class="servico">
+          <div class="part1">
+            <div class="icon"><i class="bi bi-truck" aria-hidden="true"></i></div>
+            <h3>Logística Dedicada</h3>
+          </div>
+          <div class="part2">
+            <p>Rotas otimizadas de acordo com as necessidades do seu negócio, com foco em agilidade e redução de custos.</p>
+          </div>
+          <div class="part3">
+            <button data-modal="modal1" aria-haspopup="dialog">Saiba mais <i class="bi bi-arrow-right" aria-hidden="true"></i></button>
+          </div>
+        </div>
+        <div class="servico">
+          <div class="part1">
+            <div class="icon"><i class="bi bi-box-seam" aria-hidden="true"></i></div>
+            <h3>Entrega Reversa</h3>
+          </div>
+          <div class="part2">
+            <p>Devoluções rápidas e seguras, com rastreamento e controle em cada etapa.</p>
+          </div>
+          <div class="part3">
+            <button data-modal="modal2" aria-haspopup="dialog">Saiba mais <i class="bi bi-arrow-right" aria-hidden="true"></i></button>
+          </div>
+        </div>
+        <div class="servico">
+          <div class="part1">
+            <div class="icon"><i class="bi bi-lightning-charge" aria-hidden="true"></i></div>
+            <h3>Entrega Express</h3>
+          </div>
+          <div class="part2">
+            <p>Quando a urgência é prioridade, a LVS entrega.</p>
+          </div>
+          <div class="part3">
+            <button data-modal="modal3" aria-haspopup="dialog">Saiba mais <i class="bi bi-arrow-right" aria-hidden="true"></i></button>
+          </div>
+        </div>
+        <div class="servico">
+          <div class="part1">
+            <div class="icon"><i class="bi bi-calendar-check" aria-hidden="true"></i></div>
+            <h3>Coleta Programada</h3>
+          </div>
+          <div class="part2">
+            <p>Coletas agendadas com pontualidade e eficiência garantidas.</p>
+          </div>
+          <div class="part3">
+            <button data-modal="modal4" aria-haspopup="dialog">Saiba mais <i class="bi bi-arrow-right" aria-hidden="true"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ======= Modais ======= -->
+    <div id="modal1" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal1-titulo">
+      <div class="modal-content">
+        <button class="close" aria-label="Fechar modal">&times;</button>
+        <div class="model-1">
+          <div class="icon"><i class="bi bi-truck" aria-hidden="true"></i></div>
+          <h3 id="modal1-titulo">Logística Dedicada</h3>
+        </div>
+        <div class="model-2">
+          <div class="model-2-Esquerda">
+            <h5>Principais Benefícios</h5>
+            <p><i class="bi bi-check2-circle"></i>Roteirização inteligente para reduzir custos e prazos de entrega.</p>
+            <p><i class="bi bi-check2-circle"></i>Monitoramento em tempo real com acesso total às informações da rota.</p>
+            <p><i class="bi bi-check2-circle"></i>Integração completa com sistemas ERP e WMS corporativos.</p>
+            <p><i class="bi bi-check2-circle"></i>Relatórios personalizados com indicadores de desempenho logístico.</p>
+          </div>
+          <div class="model-2-Direita">
+            <h5>Diferenciais Técnicos</h5>
+            <p><i class="bi bi-check-circle-fill"></i>Cobertura nacional com estrutura própria de atendimento.</p>
+            <p><i class="bi bi-check-circle-fill"></i>Frota rastreada e equipada com tecnologia de telemetria.</p>
+            <p><i class="bi bi-check-circle-fill"></i>Equipe especializada em logística e controle de entregas.</p>
+            <p><i class="bi bi-check-circle-fill"></i>Plataforma digital para gestão de rotas e acompanhamento de performance.</p>
+          </div>
+        </div>
+        <div class="model-3">
+          <div class="info infor1-1">
+            <div class="info1"><h4>Prazo médio:</h4><p>2 a 24 horas</p></div>
+            <div class="info1"><h4>Cobertura:</h4><p>Todo o território nacional</p></div>
+            <div class="info1"><h4>Atendimento:</h4><p>Segunda a sábado em período comercial</p></div>
+          </div>
+        </div>
+        <div class="model-4">
+          <a href="https://wa.me/5511947558301?text=Olá!%20Gostaria%20de%20solicitar%20atendimento%20sobre%20Logística%20Dedicada." target="_blank" rel="noopener" class="btn-whatsapp">
+            <i class="bi bi-whatsapp"></i> Solicitar atendimento personalizado
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal2" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal2-titulo">
+      <div class="modal-content">
+        <button class="close" aria-label="Fechar modal">&times;</button>
+        <div class="model-1">
+          <div class="icon"><i class="bi bi-box-seam"></i></div>
+          <h3 id="modal2-titulo">Entrega Reversa</h3>
+        </div>
+        <div class="model-2">
+          <div class="model-2-Esquerda">
+            <h5>Principais Benefícios</h5>
+            <p><i class="bi bi-check2-circle"></i>Coleta domiciliar ou em pontos autorizados, conforme necessidade do cliente.</p>
+            <p><i class="bi bi-check2-circle"></i>Triagem e classificação dos itens devolvidos com rastreabilidade total.</p>
+            <p><i class="bi bi-check2-circle"></i>Documentação completa e emissão de comprovantes de devolução.</p>
+            <p><i class="bi bi-check2-circle"></i>Transporte seguro e monitorado até o destino final.</p>
+          </div>
+          <div class="model-2-Direita">
+            <h5>Diferenciais Técnicos</h5>
+            <p><i class="bi bi-check-circle-fill"></i>Rastreabilidade completa em todas as etapas do processo.</p>
+            <p><i class="bi bi-check-circle-fill"></i>Redução de custos logísticos em até 30% por meio de roteirização inteligente.</p>
+            <p><i class="bi bi-check-circle-fill"></i>Conformidade com normas fiscais e ambientais aplicáveis.</p>
+            <p><i class="bi bi-check-circle-fill"></i>Integração com sistemas de gestão (ERP, WMS e plataformas do cliente).</p>
+          </div>
+        </div>
+        <div class="model-3">
+          <div class="info infor1-1">
+            <div class="info1"><h4>Prazo médio:</h4><p>2 a 24 horas</p></div>
+            <div class="info1"><h4>Cobertura:</h4><p>Todo o território nacional</p></div>
+            <div class="info1"><h4>Atendimento:</h4><p>Segunda a sábado em período comercial com emissão de nota fiscal de devolução</p></div>
+          </div>
+        </div>
+        <div class="model-4">
+          <a href="https://wa.me/5511947558301?text=Olá!%20Gostaria%20de%20solicitar%20atendimento%20sobre%20Entrega%20Reversa." target="_blank" rel="noopener" class="btn-whatsapp">
+            <i class="bi bi-whatsapp"></i> Solicitar atendimento personalizado
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal3" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal3-titulo">
+      <div class="modal-content">
+        <button class="close" aria-label="Fechar modal">&times;</button>
+        <div class="model-1">
+          <div class="icon"><i class="bi bi-lightning-charge"></i></div>
+          <h3 id="modal3-titulo">Entrega Express</h3>
+        </div>
+        <div class="model-2">
+          <div class="model-2-Esquerda">
+            <h5>Principais Benefícios</h5>
+            <p><i class="bi bi-check2-circle"></i>Resposta imediata para demandas urgentes, com coleta e entrega em até 4 horas.</p>
+            <p><i class="bi bi-check2-circle"></i>Equipe especializada disponível em horário comercial.</p>
+            <p><i class="bi bi-check2-circle"></i>Acompanhamento em tempo real do status de coleta e entrega.</p>
+            <p><i class="bi bi-check2-circle"></i>Relatórios detalhados com indicadores de desempenho logístico.</p>
+          </div>
+          <div class="model-2-Direita">
+            <h5>Diferenciais Técnicos</h5>
+            <p><i class="bi bi-check-circle-fill"></i>Cobertura regional e nacional, com atendimento prioritário.</p>
+            <p><i class="bi bi-check-circle-fill"></i>Frota rastreada, garantindo segurança e pontualidade.</p>
+            <p><i class="bi bi-check-circle-fill"></i>Tecnologia de monitoramento em tempo real em todas as etapas.</p>
+            <p><i class="bi bi-check-circle-fill"></i>Gestão automatizada de rotas para reduzir tempo e custos operacionais.</p>
+          </div>
+        </div>
+        <div class="model-3">
+          <div class="info infor1-1">
+            <div class="info1"><h4>Tempo médio de entrega:</h4><p>2 a 4h (local) e 24 a 48h (nacional)</p></div>
+            <div class="info1"><h4>Cobertura:</h4><p>Nacional</p></div>
+            <div class="info1"><h4>Disponibilidade:</h4><p>Segunda a sábado em período comercial com suporte em tempo real</p></div>
+          </div>
+        </div>
+        <div class="model-4">
+          <a href="https://wa.me/5511947558301?text=Olá!%20Gostaria%20de%20solicitar%20atendimento%20sobre%20Entrega%20Express." target="_blank" rel="noopener" class="btn-whatsapp">
+            <i class="bi bi-whatsapp"></i> Solicitar atendimento personalizado
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal4" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal4-titulo">
+      <div class="modal-content">
+        <button class="close" aria-label="Fechar modal">&times;</button>
+        <div class="model-1">
+          <div class="icon"><i class="bi bi-calendar-check"></i></div>
+          <h3 id="modal4-titulo">Coleta Programada</h3>
+        </div>
+        <div class="model-2">
+          <div class="model-2-Esquerda">
+            <h5>Principais Benefícios</h5>
+            <p><i class="bi bi-check2-circle"></i>Agendamento antecipado com mínimo de 24h e total previsibilidade.</p>
+            <p><i class="bi bi-check2-circle"></i>Janelas de entrega flexíveis, adaptadas à rotina do cliente.</p>
+            <p><i class="bi bi-check2-circle"></i>Confirmação automática de coleta e entrega com o destinatário.</p>
+            <p><i class="bi bi-check2-circle"></i>Opção de entregas recorrentes (diárias, semanais ou mensais).</p>
+          </div>
+          <div class="model-2-Direita">
+            <h5>Sistema de Gestão Online</h5>
+            <p><i class="bi bi-check-circle-fill"></i>Plataforma digital integrada para acompanhamento das entregas.</p>
+            <p><i class="bi bi-check-circle-fill"></i>Notificações automáticas em cada etapa do processo.</p>
+            <p><i class="bi bi-check-circle-fill"></i>Comprovantes digitais e históricos acessíveis em tempo real.</p>
+            <p><i class="bi bi-check-circle-fill"></i>Suporte técnico especializado para clientes corporativos.</p>
+          </div>
+        </div>
+        <div class="model-3">
+          <div class="info infor1-1">
+            <div class="info1"><h4>Prazo Médio:</h4><p>24 horas</p></div>
+            <div class="info1"><h4>Cobertura:</h4><p>Personalizada por contrato ou demanda</p></div>
+            <div class="info1"><h4>Disponibilidade:</h4><p>Diária, semanal ou mensal</p></div>
+          </div>
+        </div>
+        <div class="model-4">
+          <a href="https://wa.me/5511947558301?text=Olá!%20Gostaria%20de%20solicitar%20atendimento%20sobre%20Coleta%20Programada." target="_blank" rel="noopener" class="btn-whatsapp">
+            <i class="bi bi-whatsapp"></i> Solicitar atendimento personalizado
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Áreas de Atuação ======= -->
+  <section class="AreaAtuacao" aria-label="Área de Atuação">
+    <div class="interface-atuacao">
+      <div class="cima1">
+        <div class="atuacao">
+          <h2>Área de atuação</h2>
+          <p>Cobertura nacional com foco na excelência. Selecione uma região para conhecer nossa área de atuação.</p>
+        </div>
+        <div class="regioes" role="group" aria-label="Regiões do Brasil">
+          <button class="btn-regiao" data-regiao="centro-oeste">Centro-Oeste</button>
+          <button class="btn-regiao" data-regiao="nordeste">Nordeste</button>
+          <button class="btn-regiao" data-regiao="norte">Norte</button>
+          <button class="btn-regiao" data-regiao="sudeste">Sudeste</button>
+          <button class="btn-regiao" data-regiao="sul">Sul</button>
+        </div>
+      </div>
+      <div class="interface-maps">
+        <div class="meio1">
+          <div class="meio1-1">
+            <div class="botoes-estados" id="botoes-estados" role="list">
+              <h2><i class="bi bi-geo-alt" aria-hidden="true"></i> Estado —</h2>
+              Selecione uma região
+            </div>
+          </div>
+          <div class="meio1-2">
+            <div class="mapa" id="mapa-container" aria-label="Mapa do estado selecionado">Mapa</div>
+            <div class="MapaContato">
+              <div class="MapaContatoEsquer">
+                <h4>Precisa de entrega em?</h4>
+                <p>Nossa equipe está pronta para atender sua região</p>
+              </div>
+              <div class="MapaContatoDirei">
+                <a href="https://wa.me/5511947558301?text=Olá!%20Gostaria%20de%20solicitar%20atendimento%20sobre%20Logística%20Dedicada." target="_blank" rel="noopener" class="btn-consultar">
+                  Consultar Especialistas
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Destaques ======= -->
+  <section class="procura" aria-label="Destaques">
+    <div class="procura-container">
+      <h2>O melhor que você procura</h2>
+      <p class="subtitulo">Conectamos empresas a uma operação logística confiável, rápida e com cobertura nacional</p>
+      <div class="cards-info">
+        <div class="card">
+          <i class="bi bi-headset" aria-hidden="true"></i>
+          <h3>+20</h3>
+          <span>Pessoas no time de suporte</span>
+        </div>
+        <div class="card">
+          <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+          <h3>+500</h3>
+          <span>Cidades atendidas</span>
+        </div>
+        <div class="card">
+          <i class="bi bi-clock" aria-hidden="true"></i>
+          <h3>48h</h3>
+          <span>Tempo máximo para qualquer destino</span>
+        </div>
+        <div class="card">
+          <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+          <h3>2h</h3>
+          <span>SLA de reposição</span>
+        </div>
+      </div>
+      <p class="texto-final">Somos a escolha ideal para empresas que precisam de velocidade, segurança e controle total da operação.</p>
+      <a href="https://wa.me/5511947558301?text=Olá!%20Gostaria%20de%20solicitar%20atendimento%20sobre%20Logística%20Dedicada." target="_blank" rel="noopener" class="btn-proposta">
+        Solicitar proposta personalizada
+      </a>
+    </div>
+  </section>
+
+  <!-- ======= Frota ======= -->
+  <section class="NossaFrota" aria-label="Nossa Frota">
+    <div class="FrotaTopo">
+      <h2>Estrutura Operacional para Alta Demanda</h2>
+      <p>Nossa operação é estruturada para garantir disponibilidade, controle e confiabilidade em todas as entregas, mesmo em cenários de alta demanda.</p>
+    </div>
+    <div class="interface-frota">
+      <div class="NossaFrotaEsquerdo">
+        <div class="FrotaImagem" role="img" aria-label="Foto da frota de motos LVS"></div>
+      </div>
+      <div class="NossaFrotaDireito">
+        <div class="FrotaGrid">
+          <div class="FrotaCard">
+            <div class="FrotaCardIcone laranja">
+              <i class="bi bi-clock-fill"></i>
+            </div>
+            <div class="FrotaCardTexto">
+              <h3>Reposição Ágil</h3>
+              <p>Substituição rápida de condutores, garantindo continuidade da operação dentro do período comercial.</p>
+            </div>
+          </div>
+          <div class="FrotaCard">
+            <div class="FrotaCardIcone laranja">
+              <i class="bi bi-geo-alt-fill"></i>
+            </div>
+            <div class="FrotaCardTexto">
+              <h3>Rastreamento em Tempo Real</h3>
+              <p>Controle completo das entregas com monitoramento ativo.</p>
+            </div>
+          </div>
+          <div class="FrotaCard">
+            <div class="FrotaCardIcone laranja">
+              <i class="bi bi-shield-fill-check"></i>
+            </div>
+            <div class="FrotaCardTexto">
+              <h3>Frota Padronizada e Segura</h3>
+              <p>Motociclistas equipados e operação alinhada às exigências do cliente.</p>
+            </div>
+          </div>
+          <div class="FrotaCard">
+            <div class="FrotaCardIcone laranja">
+              <i class="bi bi-gear-fill"></i>
+            </div>
+            <div class="FrotaCardTexto">
+              <h3>Manutenção Preventiva</h3>
+              <p>Redução de falhas operacionais e maior confiabilidade nas entregas.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="FrotaRodape">
+      <div class="FrotaRodapeItem">
+        <i class="bi bi-motorcycle"></i>
+        <span class="FrotaNumero">+300</span>
+        <span class="FrotaLabel">motos ativas na operação</span>
+      </div>
+      <div class="FrotaRodapeDivisor"></div>
+      <div class="FrotaRodapeItem">
+        <span class="FrotaNumero laranja">99,8%</span>
+        <span class="FrotaLabel">disponibilidade operacional</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Contato ======= -->
+  <section class="EntreContato" aria-label="Entre em Contato">
+    <div class="ContatoCima">
+      <h2>Entre em Contato</h2>
+      <p>Estamos prontos para atender você. Preencha o formulário ou entre em contato diretamente.</p>
+    </div>
+    <div class="ContatoMeio">
+      <div class="ContatoMeioEsquerda">
+        <div class="FaleConosco">
+          <div class="Conosco">Fale Conosco</div>
+          <div class="itens-wrap">
+            <a href="mailto:lvstransportes@lvstransportes.com.br" class="conosco2">
+              <div class="conosco1-1"><i class="bi bi-envelope" aria-hidden="true"></i></div>
+              <div class="conosco1-2">
+                <p>E-mail</p>
+                <p>lvstransportes@lvstransportes.com.br</p>
+              </div>
+            </a>
+            <div class="conosco2">
+              <div class="conosco1-1"><i class="bi bi-clock" aria-hidden="true"></i></div>
+              <div class="conosco1-2">
+                <p>Horário de atendimento</p>
+                <p>Seg à Sex: 7h às 20h</p>
+                <p>Sáb: 7h às 13h</p>
+              </div>
+            </div>
+            <div class="conosco2">
+              <div class="conosco1-1"><i class="bi bi-geo-alt" aria-hidden="true"></i></div>
+              <div class="conosco1-2">
+                <p>Nossa Localização</p>
+                <p>Guarulhos — São Paulo</p>
+              </div>
+            </div>
+          </div>
+          <div class="ContatoBaixo">
+            <div class="ContatoBaixo1">
+              <i class="bi bi-check-circle-fill"></i>
+              Resposta garantida em até 24 horas
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="ContatoMeioDireita">
+        <div class="formulario">
+          <form id="formContato" novalidate>
+            <div class="form-group">
+              <label for="nome">Nome completo</label>
+              <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required />
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required />
+            </div>
+            <div class="form-group">
+              <label for="telefone">Telefone</label>
+              <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999" required />
+            </div>
+            <div class="form-group">
+              <label for="interesse">Interesse</label>
+              <select id="interesse" name="interesse" required>
+                <option value="">Selecione um serviço</option>
+                <option value="logistica-dedicada">Logística Dedicada</option>
+                <option value="entrega-reversa">Entrega Reversa</option>
+                <option value="entrega-express">Entrega Express</option>
+                <option value="coleta-programada">Coleta Programada</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" placeholder="Digite sua mensagem" rows="4" required></textarea>
+            </div>
+            <button type="submit">Enviar Mensagem <i class="bi bi-send" aria-hidden="true"></i></button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Rodapé ======= -->
+  <footer class="Rodape" aria-label="Rodapé">
+    <div class="RodapeCima">
+      <div class="CimaEsquerda">
+        <div class="RodapeLogo">
+          <span class="logo-lvs">LVS</span>
+          <span class="logo-transportes">TRANSPORTES</span>
+        </div>
+        <p>Logística rápida e estruturada para empresas que precisam de agilidade, controle e confiabilidade nas entregas.</p>
+      </div>
+      <div class="CimaMeio">
+        <h3>Contato</h3>
+        <p><i class="bi bi-envelope" aria-hidden="true"></i> lvstransportes@lvstransportes.com.br</p>
+        <p><i class="bi bi-geo-alt" aria-hidden="true"></i> Guarulhos - SP</p>
+      </div>
+      <div class="CimaDireito">
+        <p class="cta-texto">Precisa melhorar sua operação logística?</p>
+        <a href="https://wa.me/5511947558301?text=Olá!%20Gostaria%20de%20solicitar%20atendimento%20sobre%20Logística%20Dedicada." target="_blank" rel="noopener" class="btn-proposta-rodape">
+          SOLICITAR PROPOSTA
+        </a>
+      </div>
+    </div>
+    <div class="RodapeMeio"><div class="barra"></div></div>
+    <div class="RodapeBaixo">&copy; <span id="anoAtual"></span> LVS Transportes — Todos os direitos reservados</div>
+  </footer>
+
+  <script src="inicio.js"></script>
+
+</body>
+</html>

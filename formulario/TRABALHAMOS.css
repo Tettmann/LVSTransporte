@@ -1,0 +1,402 @@
+:root {
+  --azul: #4247cb;
+  --laranja: #ff7e26;
+  --preto: #010000;
+  --branco: #ffffff;
+  --cinza-bg: #f9f9f9;
+  --sombra-azul: rgba(66, 71, 203, 0.2);
+  --sombra-laranja: rgba(255, 126, 38, 0.4);
+  --radius: 12px;
+  --transition: 0.3s ease;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: var(--preto);
+  font-size: 16px;
+}
+
+/* ── CABEÇALHO ── */
+.cabecario {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9999;
+}
+
+.cabecario .interface {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--preto);
+  padding: 10px 40px;
+  box-shadow: 0 4px 15px rgba(66, 71, 203, 0.4);
+}
+
+.MenuDireita {
+  padding: 6px 12px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.MenuDireita a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+}
+
+.MenuDireita img {
+  height: 40px;
+}
+
+.MenuEsquerda nav ul {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+  margin: 0 200px 0 0;
+}
+
+.MenuEsquerda nav ul li a {
+  color: var(--branco);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.1rem;
+  position: relative;
+  padding: 8px 0;
+  transition: color var(--transition);
+}
+
+.MenuEsquerda nav ul li a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background: var(--laranja);
+  border-radius: 2px;
+  transition: width var(--transition);
+}
+
+.MenuEsquerda nav ul li a:hover {
+  color: var(--azul);
+}
+
+.MenuEsquerda nav ul li a:hover::after {
+  width: 100%;
+}
+
+/* Botão hamburguer — oculto no desktop */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--branco);
+  font-size: 28px;
+  cursor: pointer;
+  padding: 4px;
+}
+
+/* ── HERO ── */
+.hero-form {
+  position: relative;
+  background-color: #0d0f3c;
+  background-image: url('../img/trabalheConosco.png');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  padding: 160px 40px 100px;
+  color: var(--branco);
+  overflow: hidden;
+}
+
+.TelaNegra {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(1, 0, 0, 0.82) 0%,
+    rgba(1, 0, 0, 0.55) 60%,
+    rgba(1, 0, 0, 0.25) 100%
+  );
+  z-index: 1;
+}
+
+.hero-form-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 18px;
+}
+
+.badge-hero {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 60px;
+  padding: 6px 18px;
+  font-size: 16px;
+  font-weight: 600;
+  width: fit-content;
+}
+
+.badge-hero i {
+  color: var(--azul);
+  font-size: 20px;
+}
+
+.hero-form h1 {
+  font-size: 52px;
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.hero-form h1 span {
+  color: var(--laranja);
+}
+
+.hero-form-inner > p {
+  font-size: 18px;
+  line-height: 1.6;
+  opacity: 0.9;
+  max-width: 560px;
+}
+
+.hero-badges {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.badge-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 60px;
+  padding: 6px 16px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.badge-item i {
+  color: var(--laranja);
+}
+/* ── FORMULÁRIO ── */
+.form-section { background: var(--cinza-bg); padding: 70px 40px; }
+
+.form-wrapper {
+  max-width: 760px; margin: 0 auto;
+  background: var(--branco); border-radius: 20px;
+  padding: 48px; box-shadow: 0 8px 40px rgba(66,71,203,0.12);
+}
+
+.form-header { margin-bottom: 36px; }
+.form-header h2 { font-size: 28px; font-weight: 800; color: var(--azul); margin-bottom: 8px; }
+.form-header p { font-size: 15px; color: #666; }
+
+.form-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+
+.form-group {
+  display: flex; flex-direction: column; gap: 7px; margin-bottom: 20px;
+}
+
+.form-group label {
+  font-size: 13px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.8px; color: var(--azul);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%; padding: 13px 16px;
+  border: 1.5px solid #e0e0e0; border-radius: 10px;
+  font-size: 15px; color: var(--preto); background: #fafafa;
+  transition: border-color var(--transition), box-shadow var(--transition);
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--laranja);
+  box-shadow: 0 0 0 3px rgba(255,126,38,0.15);
+  background: var(--branco);
+}
+
+.form-group textarea { resize: vertical; min-height: 110px; }
+
+/* Upload */
+.file-upload-box {
+  border: 2px dashed #c8c8e8; border-radius: 12px; padding: 24px 20px;
+  cursor: pointer; transition: border-color var(--transition), background var(--transition);
+  background: #fafafe;
+}
+
+.file-upload-box:hover { border-color: var(--azul); background: #f4f4ff; }
+
+.file-upload-box input[type="file"] {
+  display: none;
+}
+
+.file-upload-content { display: flex; align-items: center; gap: 16px; }
+
+.upload-icon { font-size: 36px; color: var(--azul); flex-shrink: 0; }
+
+.upload-label { font-size: 15px; font-weight: 700; color: var(--azul); display: block; margin-bottom: 4px; }
+
+.file-info { font-size: 13px; color: #888; margin: 0; }
+
+/* Checkbox LGPD */
+.form-check-group {
+  display: flex !important; flex-direction: row !important;
+  align-items: flex-start; gap: 12px !important; margin-bottom: 28px;
+}
+
+.form-check-group input[type="checkbox"] {
+  width: 18px; height: 18px; min-width: 18px;
+  accent-color: var(--azul); margin-top: 2px; cursor: pointer;
+}
+
+.form-check-group label {
+  font-size: 13px; font-weight: 500; color: #555; line-height: 1.5;
+  text-transform: none; letter-spacing: 0; cursor: pointer;
+}
+
+/* Botão enviar */
+.btn-enviar {
+  width: 100%; padding: 16px; border-radius: 12px;
+  background: linear-gradient(90deg, var(--laranja), #ff9a4d);
+  color: var(--branco); font-size: 17px; font-weight: 700; border: none;
+  cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 10px;
+  box-shadow: 0 4px 16px rgba(255,126,38,0.4);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.btn-enviar:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(255,126,38,0.5); }
+
+/* ── RODAPÉ ── */
+.Rodape { background-color: #111111; color: var(--branco); }
+
+.RodapeCima {
+  display: flex; flex-wrap: wrap; gap: 0; padding: 28px 0;
+  justify-content: center; align-items: flex-start; max-width: 1400px; margin: 0 auto;
+}
+
+.CimaEsquerda {
+  flex: 1; min-width: 200px; max-width: 380px;
+  padding: 0 32px; border-right: 1px solid rgba(255,255,255,0.10);
+}
+
+.RodapeLogo { display: flex; align-items: baseline; gap: 8px; margin-bottom: 10px; }
+.logo-lvs { font-size: 16px; font-weight: 900; color: var(--branco); letter-spacing: 1px; }
+.logo-transportes { font-size: 16px; font-weight: 900; color: var(--branco); letter-spacing: 1px; }
+.CimaEsquerda p { font-size: 14px; color: #aaaaaa; line-height: 1.6; }
+
+.CimaMeio {
+  flex: 1; min-width: 200px; max-width: 380px;
+  padding: 0 32px; border-right: 1px solid rgba(255,255,255,0.10);
+}
+
+.CimaMeio h3 { color: var(--laranja); font-size: 15px; font-weight: 700; margin-bottom: 12px; letter-spacing: 0.5px; }
+.CimaMeio p { font-size: 14px; color: #cccccc; margin-bottom: 8px; display: flex; align-items: center; gap: 10px; }
+.CimaMeio p i { font-size: 15px; color: #888888; flex-shrink: 0; }
+
+.CimaDireito {
+  flex: 1; min-width: 200px; max-width: 380px;
+  padding: 0 32px; display: flex; flex-direction: column; align-items: flex-start; gap: 12px;
+}
+
+.cta-texto { font-size: 17px; font-weight: 700; color: var(--branco); line-height: 1.3; margin: 0; }
+
+.btn-proposta-rodape {
+  display: inline-block; background: var(--laranja); color: var(--branco);
+  text-decoration: none; padding: 10px 22px; border-radius: 6px;
+  font-size: 13px; font-weight: 800; letter-spacing: 1.2px; white-space: nowrap;
+  transition: background var(--transition), transform var(--transition);
+}
+
+.btn-proposta-rodape:hover { background: #e06b1a; color: var(--branco); transform: translateY(-2px); }
+
+.RodapeMeio { padding: 0 80px; }
+.barra { border: none; border-top: 1px solid rgba(255,255,255,0.10); margin: 0; }
+.RodapeBaixo { text-align: center; padding: 14px; font-size: 13px; color: #666666; }
+
+/* ── RESPONSIVO — TABLET ── */
+@media (max-width: 900px) {
+  .form-wrapper { padding: 36px 28px; }
+  .RodapeCima { flex-direction: column; align-items: center; }
+  .CimaEsquerda, .CimaMeio, .CimaDireito { border: none; max-width: 100%; }
+}
+
+/* ── RESPONSIVO — MOBILE ── */
+@media (max-width: 768px) {
+
+  /* Cabeçalho */
+  .cabecario .interface { padding: 10px 20px; }
+  .menu-toggle { display: block; }
+
+  .MenuEsquerda {
+    display: none; position: absolute; top: 100%; left: 0;
+    width: 100%; background-color: var(--preto);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4); z-index: 9998;
+  }
+
+  .MenuEsquerda.menu-aberto { display: block; }
+
+  .MenuEsquerda nav ul { flex-direction: column; gap: 0; margin: 0; padding: 10px 0; }
+
+  .MenuEsquerda nav ul li a {
+    display: block; padding: 14px 24px; font-size: 1rem;
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+  }
+
+  .MenuEsquerda nav ul li:last-child a { border-bottom: none; }
+
+  /* Hero */
+  .hero-form-inner { padding: 50px 24px; }
+  .hero-form-inner h1 { font-size: 32px; }
+  .hero-form-inner > p { font-size: 15px; }
+  .hero-badges { flex-direction: column; gap: 8px; }
+
+  /* Formulário */
+  .form-section { padding: 40px 16px; }
+  .form-wrapper { padding: 28px 20px; }
+  .form-row-2 { grid-template-columns: 1fr; }
+  .form-header h2 { font-size: 22px; }
+
+  /* Rodapé */
+  .RodapeCima { flex-direction: column; align-items: flex-start; gap: 24px; padding: 28px 24px; }
+  .CimaEsquerda, .CimaMeio, .CimaDireito { border: none; max-width: 100%; padding: 0; }
+  .RodapeMeio { padding: 0 24px; }
+}
+
+@media (max-width: 480px) {
+  .hero-form-inner h1 { font-size: 26px; }
+  .badge-hero { font-size: 12px; }
+}

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="Duvidas.css" />
+  <title>Dúvidas Frequentes — LVS Transportes</title>
+</head>
+
+<body>
+
+  <!-- ======= Cabeçalho ======= -->
+  <header class="cabecario">
+    <div class="interface">
+      <div class="MenuDireita">
+        <a href="../index.html">
+          <img src="../img/teste1.png" alt="Logo LVS Transportes">
+        </a>
+      </div>
+      <div class="MenuEsquerda" id="menuEsquerda">
+        <nav>
+          <ul>
+            <li><a href="../index.html">Início</a></li>
+            <li><a href="../SobreNos/SobreNos.html">Sobre Nós</a></li>
+            <li><a href="Duvida.html">Dúvidas Frequentes</a></li>
+            <li><a href="../formulario/FORM1.html">Trabalhe Conosco</a></li>
+          </ul>
+        </nav>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <i class="bi bi-list"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ======= HERO ======= -->
+  <section class="hero-duvidas" aria-label="Hero Dúvidas Frequentes">
+    <div class="hero-overlay"></div>
+    <div class="hero-conteudo">
+      <span class="hero-badge"><i class="bi bi-question-circle"></i> Central de Ajuda</span>
+      <h1 class="hero-titulo">Dúvidas <span class="hero-destaque">Frequentes</span></h1>
+      <p class="hero-subtitulo">Encontre respostas rápidas sobre nossos serviços, operações e atendimento.</p>
+    </div>
+  </section>
+
+  <!-- ======= FAQ ======= -->
+  <section class="faq-section" aria-label="Perguntas Frequentes">
+    <div class="faq-inner">
+      <h2 class="titulo-perguntas">Perguntas Frequentes</h2>
+
+      <div class="abas-perguntas" role="tablist" aria-label="Categorias de perguntas">
+        <button class="aba ativa" data-aba="gerais" role="tab">Gerais</button>
+        <button class="aba" data-aba="operacoes" role="tab">Operações</button>
+        <button class="aba" data-aba="rastreio" role="tab">Rastreamento</button>
+        <button class="aba" data-aba="entregadores" role="tab">Entregadores</button>
+        <button class="aba" data-aba="comercial" role="tab">Comercial</button>
+        <button class="aba" data-aba="atendimento" role="tab">Atendimento</button>
+      </div>
+
+      <div class="conteudos-abas">
+
+        <!-- Gerais -->
+        <div class="conteudo-aba ativa" id="gerais">
+          <div class="item-pergunta">
+            <button class="pergunta">Quais serviços a LVS oferece?<span class="seta"><i class="bi bi-chevron-down"></i></span></button>
+            <div class="resposta">
+              <p>A LVS atua com soluções completas em motofrete, incluindo coletas, entregas programadas, serviços dedicados e operações personalizadas conforme a necessidade de cada cliente.</p>
+            </div>
+          </div>
+          <div class="item-pergunta">
+            <button class="pergunta">A LVS atende pessoas físicas?<span class="seta"><i class="bi bi-chevron-down"></i></span></button>
+            <div class="resposta">
+              <p>Nosso foco é o atendimento a empresas que demandam estrutura logística contínua. Avaliamos atendimentos pontuais conforme a demanda.</p>
+            </div>
+          </div>
+          <div class="item-pergunta">
+            <button class="pergunta">Em quais regiões a LVS atua?<span class="seta"><i class="bi bi-chevron-down"></i></span></button>
+            <div class="resposta">
+              <p>Atuamos em todas as regiões do Brasil, com capacidade de estruturar operações logísticas de acordo com a demanda e localidade de cada cliente.</p>
+            </div>
+          </div>
+          <div class="item-pergunta">
+            <button class="pergunta">Como funciona a contratação do serviço?<span class="seta"><i class="bi bi-chevron-down"></i></span></button>
+            <div class="resposta">
+              <p>A contratação é feita de forma simples, com análise da operação do cliente para definição do modelo ideal de atendimento, garantindo alinhamento com a demanda e volume de entregas.</p>
+            </div>
+          </div>
+          <div class="item-pergunta">
+            <button class="pergunta">Os serviços podem ser personalizados?<span class="seta"><i class="bi bi-chevron-down"></i></span></button>
+            <div class="resposta">
+              <p>Sim. Estruturamos a operação de acordo com a necessidade de cada cliente, considerando volume, região, tipo de entrega e nível de controle necessário.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Operações -->
+        <div class="conteudo-aba" id="operacoes">
+          <div class="item-pergunta">
+            <button class="pergunta">A LVS garante cumprimento de prazos (SLA)?<span class="seta"><i class="bi bi-chevron-down"></i></span></button>
+            <div class="resposta">
+              <p>Trabalhamos com prazos definidos e acompanhamento contínuo da operação, garantindo maior previsibilidade e controle nas entregas.</p>
+            </div>
+          </div>
+          <div class="item-pergunta">
+            <button class="pergunta">Como funciona o controle das entregas no dia a dia?<span class="seta"><i class="bi bi-chevron-down"></i></span></button>
+            <div class="resposta">
+              <p>A operação é acompanhada em tempo real, com gestão ativa das entregas, permitindo controle total desde a coleta até a finalização.</p>
+            </div>
+          </div>
+          <div class="item-pergunta">
+            <button class="pergunta">Como são tratados imprevistos ou ocorrências?<span class="seta"><i class="bi bi-chevron-down"></i></span></button>
+            <div class="resposta">
+              <p>Atuamos de forma rápida e organizada, com acompanhamento da equipe operacional para resolução de ocorrências sem impacto significativo na operação do cliente.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Rastreamento -->
+        <div class="conteudo-aba" id="rastreio">
+          <div class="item-pergunta">
+            <button class="pergunta">Existe rastreamento em tempo real?<span class="seta"><i class="bi bi-chevron-down"></i></span></button>
+            <div class="resposta">
+              <p>Sim. Todas as entregas podem ser acompanhadas em tempo real, garantindo visibilidade e controle durante toda a operação.</p>
+            </div>
+          </div>
+          <div class="item-pergunta">
+            <button class="pergunta">Recebo atualizações sobre as entregas?<span class="seta"><i class="bi bi-chevron-down"></i></span></button>
+            <div class="resposta">
+              <p>Sim. As informações são atualizadas conforme o andamento das entregas, permitindo acompanhamento contínuo.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Entregadores -->
+        <div class="conteudo-aba" id="entregadores">
+          <div class="item-pergunta">
+            <button class="pergunta">Os motoboys são próprios ou terceirizados?<span class="seta"><i class="bi bi-chevron-down"></i></span></button>
+            <div class="resposta">
+              <p>Trabalhamos com profissionais alinhados aos nossos padrões operacionais, garantindo qualidade e consistência na execução das entregas.</p>
+            </div>
+          </div>
+          <div class="item-pergunta">
+            <button class="pergunta">A equipe é treinada e padronizada?<span class="seta"><i class="bi bi-chevron-down"></i></span></button>
+            <div class="resposta">
+              <p>Sim. Nossos profissionais seguem padrões operacionais definidos, com foco em segurança, organização e qualidade no atendimento.</p>
+            </div>
+          </div>
+          <div class="item-pergunta">
+            <button class="pergunta">Os entregadores utilizam equipamentos de segurança?<span class="seta"><i class="bi bi-chevron-down"></i></span></button>
+            <div class="resposta">
+              <p>Sim. Todos utilizam equipamentos adequados, seguindo as normas de segurança exigidas.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Comercial -->
+        <div class="conteudo-aba" id="comercial">
+          <div class="item-pergunta">
+            <button class="pergunta">Como é definido o valor do serviço?<span class="seta"><i class="bi bi-chevron-down"></i></span></button>
+            <div class="resposta">
+              <p>O valor é definido com base na necessidade da operação, considerando volume, região, complexidade e nível de serviço requerido.</p>
+            </div>
+          </div>
+          <div class="item-pergunta">
+            <button class="pergunta">Existe contrato mínimo ou fidelidade?<span class="seta"><i class="bi bi-chevron-down"></i></span></button>
+            <div class="resposta">
+              <p>Os modelos de contratação são definidos conforme a operação, podendo variar de acordo com o tipo de serviço contratado.</p>
+            </div>
+          </div>
+          <div class="item-pergunta">
+            <button class="pergunta">É possível ajustar o serviço conforme a demanda?<span class="seta"><i class="bi bi-chevron-down"></i></span></button>
+            <div class="resposta">
+              <p>Sim. A operação pode ser ajustada conforme a variação da demanda, garantindo flexibilidade ao cliente.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Atendimento -->
+        <div class="conteudo-aba" id="atendimento">
+          <div class="item-pergunta">
+            <button class="pergunta">Como posso solicitar uma proposta?<span class="seta"><i class="bi bi-chevron-down"></i></span></button>
+            <div class="resposta">
+              <p>Você pode entrar em contato através do formulário no site ou pelos nossos canais de atendimento. Retornamos com uma proposta alinhada à sua necessidade.</p>
+            </div>
+          </div>
+          <div class="item-pergunta">
+            <button class="pergunta">Qual o prazo de resposta?<span class="seta"><i class="bi bi-chevron-down"></i></span></button>
+            <div class="resposta">
+              <p>Nosso retorno é realizado de forma rápida, geralmente dentro do mesmo dia útil.</p>
+            </div>
+          </div>
+          <div class="item-pergunta">
+            <button class="pergunta">Existe suporte durante a operação?<span class="seta"><i class="bi bi-chevron-down"></i></span></button>
+            <div class="resposta">
+              <p>Sim. Nossa equipe acompanha a operação continuamente, garantindo suporte sempre que necessário.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= CTA Ajuda ======= -->
+  <section class="cta-ajuda" aria-label="Ainda precisa de ajuda?">
+    <div class="cta-overlay"></div>
+    <div class="cta-ajuda-inner">
+      <h2>Ainda tem dúvidas?</h2>
+      <p>Nossa equipe está pronta para te atender agora mesmo pelo WhatsApp.</p>
+      <a href="https://wa.me/5511947558301?text=Olá!%20Gostaria%20de%20solicitar%20atendimento%20sobre%20Logística%20Dedicada."
+        target="_blank" rel="noopener" class="btn-whatsapp-cta">
+        <i class="bi bi-whatsapp"></i> Falar com a equipe
+      </a>
+      <div class="info-item">
+        <i class="bi bi-clock"></i>
+        <div>
+          <strong>Horário de atendimento</strong>
+          <span>Seg à Sex: 7h às 20h <br>Sab: 7h às 13h</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Rodapé ======= -->
+  <footer class="Rodape" aria-label="Rodapé">
+    <div class="RodapeCima">
+      <div class="CimaEsquerda">
+        <div class="RodapeLogo">
+          <span class="logo-lvs">LVS</span>
+          <span class="logo-transportes">TRANSPORTES</span>
+        </div>
+        <p>Logística rápida e estruturada para empresas que precisam de agilidade, controle e confiabilidade nas entregas.</p>
+      </div>
+      <div class="CimaMeio">
+        <h3>Contato</h3>
+        <p><i class="bi bi-envelope" aria-hidden="true"></i> lvstransportes@lvstransportes.com.br</p>
+        <p><i class="bi bi-geo-alt" aria-hidden="true"></i> Guarulhos - SP</p>
+      </div>
+      <div class="CimaDireito">
+        <p class="cta-texto">Precisa melhorar sua operação logística?</p>
+        <a href="https://wa.me/5511947558301?text=Olá!%20Gostaria%20de%20solicitar%20atendimento%20sobre%20Logística%20Dedicada."
+          target="_blank" rel="noopener" class="btn-proposta-rodape">
+          SOLICITAR PROPOSTA
+        </a>
+      </div>
+    </div>
+    <div class="RodapeMeio"><div class="barra"></div></div>
+    <div class="RodapeBaixo">&copy; <span id="anoAtual"></span> LVS Transportes — Todos os direitos reservados</div>
+  </footer>
+
+  <script src="Duvidas.js"></script>
+  <script>
+    document.getElementById('anoAtual').textContent = new Date().getFullYear();
+
+    // Menu mobile
+    const menuToggle = document.getElementById('menuToggle');
+    const menuEsquerda = document.getElementById('menuEsquerda');
+    if (menuToggle && menuEsquerda) {
+      menuToggle.addEventListener('click', () => {
+        const aberto = menuEsquerda.classList.toggle('menu-aberto');
+        menuToggle.setAttribute('aria-expanded', aberto);
+        menuToggle.querySelector('i').className = aberto ? 'bi bi-x' : 'bi bi-list';
+      });
+      menuEsquerda.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          menuEsquerda.classList.remove('menu-aberto');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.querySelector('i').className = 'bi bi-list';
+        });
+      });
+    }
+  </script>
+</body>
+
+</html>

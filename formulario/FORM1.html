@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="TRABALHAMOS.css" />
+  <title>Trabalhe Conosco — LVS Transportes</title>
+</head>
+<body>
+
+  <header class="cabecario">
+    <div class="interface">
+      <div class="MenuDireita">
+        <a href="../index.html">
+          <img src="../img/teste1.png" alt="Logo LVS Transportes">
+        </a>
+      </div>
+      <div class="MenuEsquerda" id="menuEsquerda">
+        <nav>
+          <ul>
+            <li><a href="../index.html">Início</a></li>
+            <li><a href="../SobreNos/SobreNos.html">Sobre Nós</a></li>
+            <li><a href="../DuvidaFrequente/Duvida.html">Dúvidas Frequentes</a></li>
+            <li><a href="FORM1.html">Trabalhe Conosco</a></li>
+          </ul>
+        </nav>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <i class="bi bi-list"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ── HERO ── -->
+  <section class="hero-form" aria-label="Trabalhe Conosco">
+    <div class="TelaNegra"></div>
+    <div class="hero-form-inner">
+      <span class="badge-hero">
+        <i class="bi bi-people-fill"></i> Faça parte do time
+      </span>
+      <h1>Trabalhe <span>Conosco</span></h1>
+      <p>A LVS está sempre em busca de profissionais para fortalecer nossa operação. Envie seu currículo e aguarde o contato da nossa equipe.</p>
+      <div class="hero-badges">
+        <span class="badge-item"><i class="bi bi-bicycle"></i> +100 motos em operação</span>
+        <span class="badge-item"><i class="bi bi-geo-alt-fill"></i> Guarulhos - SP</span>
+        <span class="badge-item"><i class="bi bi-clock-fill"></i> Oportunidades contínuas</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FORMULÁRIO ── -->
+  <section class="form-section" aria-label="Formulário de candidatura">
+    <div class="form-wrapper">
+      <div class="form-header">
+        <h2>Envie o seu currículo</h2>
+        <p>Preencha os dados abaixo. Entraremos em contato assim que surgir uma oportunidade.</p>
+      </div>
+
+      <form id="formTrabalhe" action="enviar.php" method="POST" enctype="multipart/form-data" novalidate>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required />
+          </div>
+          <div class="form-group">
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999" required />
+          </div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="cep">CEP</label>
+            <input type="text" id="cep" name="cep" placeholder="00000-000" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="veiculo">Tipo de Veículo</label>
+          <select id="veiculo" name="veiculo" required>
+            <option value="">Selecione o tipo de veículo</option>
+            <option value="moto">Moto</option>
+            <option value="carro">Carro</option>
+            <option value="van">Van</option>
+          </select>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="modelo_veiculo">Modelo do Veículo</label>
+            <input type="text" id="modelo_veiculo" name="modelo_veiculo" placeholder="Ex: Honda Pop 110" />
+          </div>
+          <div class="form-group">
+            <label for="ano_veiculo">Ano do Veículo</label>
+            <input type="number" id="ano_veiculo" name="ano_veiculo" placeholder="2022" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="mensagem">Mensagem (opcional)</label>
+          <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte um pouco sobre sua experiência..."></textarea>
+        </div>
+
+        <div class="form-group">
+          <label>Currículo</label>
+          <div class="file-upload-box" id="fileBox">
+            <input type="file" id="curriculo" name="curriculo" accept=".doc,.docx,.pdf,.png" required />
+            <div class="file-upload-content">
+              <i class="bi bi-cloud-upload upload-icon"></i>
+              <div>
+                <span class="upload-label">Clique para selecionar o arquivo</span>
+                <p id="file-name" class="file-info">Formatos aceitos: .doc, .docx, .pdf ou .png (máx. 10MB)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group form-check-group">
+          <input type="checkbox" id="lgpd" name="lgpd" required />
+          <label for="lgpd">
+            Declaro que estou ciente de que a Empresa poderá utilizar os dados fornecidos estritamente para fins de recrutamento, dentro dos limites da Lei Geral de Proteção de Dados (Lei nº 13.709/2018).
+          </label>
+        </div>
+
+        <button type="submit" class="btn-enviar">
+          Enviar Candidatura <i class="bi bi-send"></i>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="Rodape" aria-label="Rodapé">
+    <div class="RodapeCima">
+      <div class="CimaEsquerda">
+        <div class="RodapeLogo">
+          <span class="logo-lvs">LVS</span>
+          <span class="logo-transportes">TRANSPORTES</span>
+        </div>
+        <p>Logística rápida e estruturada para empresas que precisam de agilidade, controle e confiabilidade nas entregas.</p>
+      </div>
+      <div class="CimaMeio">
+        <h3>Contato</h3>
+        <p><i class="bi bi-envelope" aria-hidden="true"></i> lvstransportes@lvstransportes.com.br</p>
+        <p><i class="bi bi-geo-alt" aria-hidden="true"></i> Guarulhos - SP</p>
+      </div>
+      <div class="CimaDireito">
+        <p class="cta-texto">Precisa melhorar sua operação logística?</p>
+        <a href="https://wa.me/5511947558301?text=Olá!%20Gostaria%20de%20solicitar%20atendimento%20sobre%20Logística%20Dedicada." target="_blank" rel="noopener" class="btn-proposta-rodape">
+          SOLICITAR PROPOSTA
+        </a>
+      </div>
+    </div>
+    <div class="RodapeMeio"><div class="barra"></div></div>
+    <div class="RodapeBaixo">&copy; <span id="anoAtual"></span> LVS Transportes — Todos os direitos reservados</div>
+  </footer>
+
+  <script>
+    document.getElementById('anoAtual').textContent = new Date().getFullYear();
+
+    // Menu mobile
+    const menuToggle = document.getElementById('menuToggle');
+    const menuEsquerda = document.getElementById('menuEsquerda');
+    if (menuToggle && menuEsquerda) {
+      menuToggle.addEventListener('click', () => {
+        const aberto = menuEsquerda.classList.toggle('menu-aberto');
+        menuToggle.setAttribute('aria-expanded', aberto);
+        menuToggle.querySelector('i').className = aberto ? 'bi bi-x' : 'bi bi-list';
+      });
+      menuEsquerda.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          menuEsquerda.classList.remove('menu-aberto');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.querySelector('i').className = 'bi bi-list';
+        });
+      });
+    }
+
+    // Upload de arquivo
+    const inputFile = document.getElementById('curriculo');
+    const fileBox = document.getElementById('fileBox');
+    const fileNameDisplay = document.getElementById('file-name');
+
+    fileBox.addEventListener('click', () => inputFile.click());
+
+    inputFile.addEventListener('change', function () {
+      fileNameDisplay.textContent = this.files.length > 0
+        ? `✓ Arquivo: ${this.files[0].name}`
+        : 'Formatos aceitos: .doc, .docx, .pdf ou .png';
+    });
+
+    // Validação antes de enviar
+    document.getElementById('formTrabalhe').addEventListener('submit', function (e) {
+      if (inputFile.files.length === 0) {
+        e.preventDefault();
+        alert('Por favor, selecione seu currículo antes de enviar.');
+      }
+    });
+  </script>
+</body>
+</html>
